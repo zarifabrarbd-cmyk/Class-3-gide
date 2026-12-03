@@ -1,0 +1,6 @@
+{
+  "name": "Class 3 Guide",
+  "description": "An interactive Class 3 study guide with chapter summaries, solved Q&As, and practice quizzes across English, Math, Science, Social Studies, and General Knowledge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

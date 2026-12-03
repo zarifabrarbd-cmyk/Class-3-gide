@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Class 3 Guide</string>
+    <string name="nav_home">Subjects</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_saved">Saved</string>
+    <string name="nav_quiz">Practice</string>
+    <string name="hero_badge">Grade 3 Study Companion</string>
+    <string name="hero_title">Ready to Learn Today?</string>
+    <string name="hero_subtitle">Explore chapter notes, solved Q&amp;As, and fun quizzes.</string>
+    <string name="continue_reading">Continue Reading</string>
+    <string name="daily_quiz_cta">Quick Mixed Quiz</string>
+    <string name="all_subjects">All Subjects</string>
+    <string name="chapters_label">Chapters</string>
+    <string name="completed_label">Completed</string>
+    <string name="stars_earned">Quiz Stars</string>
+    <string name="search_placeholder">Search chapters, topics, or Q&amp;As…</string>
+    <string name="saved_title">Saved Study Pack</string>
+    <string name="saved_empty_title">No Saved Chapters Yet</string>
+    <string name="saved_empty_subtitle">Tap the bookmark icon inside any chapter to save it here for quick revision before exams.</string>
+    <string name="explore_subjects">Explore Subjects</string>
+    <string name="tab_summary">Summary</string>
+    <string name="tab_qa">Q&amp;A Guide</string>
+    <string name="tab_quiz">Quiz</string>
+    <string name="practice_mode_hide">Hide Answers (Self-Test)</string>
+    <string name="reveal_answer">Reveal Answer</string>
+    <string name="hide_answer">Hide Answer</string>
+    <string name="mark_complete">Mark Chapter Complete</string>
+    <string name="completed_badge">Completed</string>
+    <string name="study_settings">Study Preferences</string>
+    <string name="large_text_label">Large Reading Text</string>
+    <string name="dark_mode_label">Dark Theme</string>
+    <string name="reset_progress_label">Reset Study Progress</string>
+</resources>
